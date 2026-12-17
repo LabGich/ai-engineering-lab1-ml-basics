@@ -17,3 +17,22 @@ We will use:
 - Train/test splitting.
 - Cross-validation.
 - Model evaluation metrics.
+
+# Run the program
+
+Clone the repository
+```git
+git clone https://github.com/LabGich/ai-engineering-lab1-ml-basics.git
+```
+
+Install the project dependencies using uv.
+
+Sync the project dependencies
+```python
+uv sync
+```
+
+Run the program
+```python
+python -m machine_learning_basics
+```
